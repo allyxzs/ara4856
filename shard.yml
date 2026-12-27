@@ -1,0 +1,10 @@
+name: ara4856
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beachwear Organizer — beachwear organizer with cards, collections, records and shared responsibilities (ARA 4856, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4856:
+    main: src/main.cr
